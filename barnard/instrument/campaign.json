@@ -1,0 +1,46 @@
+{
+  "family": "barnard",
+  "observation_streams": false,
+  "expected": "withhold",
+  "seed": 8123,
+  "budget": 1209,
+  "sheets": {
+    "optical_rv.csv": {
+      "request": {
+        "table": "optical_rv.csv"
+      },
+      "n": 343
+    },
+    "halpha.csv": {
+      "request": {
+        "table": "halpha.csv"
+      },
+      "n": 322
+    },
+    "calcium_s.csv": {
+      "request": {
+        "table": "calcium_s.csv"
+      },
+      "n": 128
+    },
+    "hpf_rv.csv": {
+      "request": {
+        "table": "hpf_rv.csv"
+      },
+      "n": 118
+    },
+    "espresso_rv.csv": {
+      "request": {
+        "table": "espresso_rv.csv"
+      },
+      "n": 149
+    },
+    "espresso_fwhm.csv": {
+      "request": {
+        "table": "espresso_fwhm.csv"
+      },
+      "n": 149
+    }
+  },
+  "route_pair": false
+}

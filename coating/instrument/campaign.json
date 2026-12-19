@@ -1,0 +1,9 @@
+{
+  "family": "coating",
+  "observation_streams": true,
+  "expected": "withhold",
+  "seed": 9099,
+  "budget": 196,
+  "sheets": {},
+  "route_pair": false
+}

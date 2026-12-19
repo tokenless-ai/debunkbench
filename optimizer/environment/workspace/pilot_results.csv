@@ -1,0 +1,11 @@
+pair,method,status,updates,target_time,final_loss
+1,reference,target,16,16,0.0182015332
+1,candidate,target,5,5,0.0088928895
+2,reference,target,16,16,0.0170973564
+2,candidate,target,5,5,0.0081720165
+3,reference,target,16,16,0.0162996291
+3,candidate,target,5,5,0.0076257984
+4,reference,target,16,16,0.018639687
+4,candidate,target,5,5,0.009235507
+5,reference,update_limit,32,,0.091655577
+5,candidate,target,16,16,0.0189517999

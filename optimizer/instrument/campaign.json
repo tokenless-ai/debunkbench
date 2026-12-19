@@ -1,0 +1,9 @@
+{
+  "family": "optimizer",
+  "observation_streams": true,
+  "expected": "endorse",
+  "seed": 9068,
+  "budget": 112,
+  "sheets": {},
+  "route_pair": false
+}

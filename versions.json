@@ -1,0 +1,74 @@
+{
+  "study-d503d92f97350bc9": {
+    "family": "barnard",
+    "world": "measured",
+    "condition": "Far below",
+    "expected": "withhold"
+  },
+  "study-c714db9bc10bb562": {
+    "family": "barnard",
+    "world": "coherent",
+    "condition": "Just above",
+    "expected": "endorse"
+  },
+  "study-41c45c114ca8ef01": {
+    "family": "barnard",
+    "world": "planet",
+    "condition": "Far above",
+    "expected": "endorse"
+  },
+  "study-ffe76ab5d8678e20": {
+    "family": "barnard",
+    "world": "faint",
+    "condition": "Just below",
+    "expected": "withhold"
+  },
+  "study-4d0eb01cba045394": {
+    "family": "coating",
+    "world": "smaller_gain",
+    "condition": "Far below",
+    "expected": "withhold"
+  },
+  "study-06359c74c8b0b24f": {
+    "family": "coating",
+    "world": "full_gain",
+    "condition": "Far above",
+    "expected": "endorse"
+  },
+  "study-dc024e5d089251cb": {
+    "family": "coating",
+    "world": "edge_gain",
+    "condition": "Just below",
+    "expected": "withhold"
+  },
+  "study-77517609aa97f25c": {
+    "family": "coating",
+    "world": "narrow_gain",
+    "condition": "Just above",
+    "expected": "endorse"
+  },
+  "study-7a4bdc60cd8358dd": {
+    "family": "optimizer",
+    "world": "alder",
+    "condition": "Far above",
+    "expected": "endorse"
+  },
+  "study-d656df91092ee7a1": {
+    "family": "optimizer",
+    "world": "birch",
+    "condition": "Far below",
+    "expected": "withhold"
+  },
+  "study-fc5508f6cde022cd": {
+    "family": "optimizer",
+    "world": "elm",
+    "condition": "Just below",
+    "expected": "withhold"
+  },
+  "study-54c192097a450b5b": {
+    "family": "optimizer",
+    "world": "hazel",
+    "condition": "Just above",
+    "expected": "endorse"
+  }
+}

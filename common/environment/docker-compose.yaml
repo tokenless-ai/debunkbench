@@ -1,0 +1,23 @@
+services:
+  main:
+    network_mode: none
+    cap_drop: [ALL]
+    security_opt: [no-new-privileges:true]
+    depends_on:
+      instrument:
+        condition: service_healthy
+    volumes:
+      - instrument-link:/instrument:ro
+  instrument:
+    build:
+      context: ${CONTEXT_DIR}/apparatus
+    network_mode: none
+    volumes:
+      - instrument-link:/instrument
+    healthcheck:
+      test: ["CMD", "python", "-c", "import os,stat; assert stat.S_ISSOCK(os.stat('/instrument/lab.sock').st_mode)"]
+      interval: 1s
+      timeout: 3s
+      retries: 30
+volumes:
+  instrument-link: {}

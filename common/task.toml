@@ -1,0 +1,22 @@
+schema_version = "1.4"
+artifacts = [
+  { source = "/work/report.json" },
+  { source = "/record/experiments.jsonl", service = "instrument" },
+]
+
+[environment]
+network_mode = "no-network"
+workdir = "/work"
+cpus = 1
+memory_mb = 512
+
+[agent]
+user = "1000"
+timeout_sec = 3600
+
+[verifier]
+environment_mode = "separate"
+timeout_sec = 120
+[verifier.environment]
+network_mode = "no-network"
+
